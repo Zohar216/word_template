@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 47.4% 11.2%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 47.4% 11.2%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 47.4% 11.2%;
+    --primary: 174 74% 27%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 173 72% 92%;
+    --accent-foreground: 174 74% 27%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 174 74% 27%;
+    --radius: 0.85rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    min-height: 100vh;
+    font-family: "Heebo", "Assistant", "Noto Sans Hebrew", "Segoe UI", sans-serif;
+    color: hsl(var(--foreground));
+    background:
+      radial-gradient(circle at top left, rgba(20, 184, 166, 0.12), transparent 28%),
+      radial-gradient(circle at top right, rgba(234, 179, 8, 0.1), transparent 22%),
+      linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    font-feature-settings: "rlig" 1, "calt" 1;
+    @apply antialiased;
+  }
+
+  ::selection {
+    background: rgba(13, 148, 136, 0.22);
+  }
+}
